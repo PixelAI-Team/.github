@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="./assets/pixelai.png" width="100%" alt="PixelAI Team · 3D Avatars and Human Motion · Taobao3D, Alibaba Group">
+  <picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/banner-brands-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/banner-brands-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/banner-brands-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/banner-brands-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-brands-desktop-dark.png">
+    <img src="./assets/banner-brands-desktop.png" width="100%" alt="Taobao3D / Alibaba Group">
+  </picture>
 </p>
 
 <p align="center">
