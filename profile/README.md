@@ -3,12 +3,15 @@
 </p>
 
 <p align="center">
-  We build <strong>3D digital humans</strong> for interactive shopping and augmented reality.<br>
-  Our work spans 3D reconstruction, facial animation and speech-driven gestures.
-</p>
-
-<p align="center">
-  <a href="https://alibaba.github.io/Taobao3D/en/"><img src="./assets/site.png" alt="Taobao3D website" height="32" align="middle"></a>&#8194;<a href="https://github.com/orgs/PixelAI-Team/repositories"><img src="./assets/hub.png" alt="GitHub repositories" height="32" align="middle"></a>&#8194;<a href="https://huggingface.co/PixelAI-Team"><img src="./assets/models.png" alt="Hugging Face" height="32" align="middle"></a>
+  <picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/intro-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/intro-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/intro-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/intro-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-desktop-dark.png">
+    <img src="./assets/intro-desktop.png" width="100%" alt="We build 3D digital humans for interactive shopping and augmented reality. Our work spans 3D reconstruction, facial animation and speech-driven gestures.">
+  </picture><br>
+  <a href="https://alibaba.github.io/Taobao3D/en/"><img src="./assets/pub-taobao3d.png" height="32" alt="Taobao3D"></a> <a href="https://github.com/orgs/PixelAI-Team/repositories"><img src="./assets/pub-github.png" height="32" alt="GitHub"></a> <a href="https://huggingface.co/PixelAI-Team"><img src="./assets/pub-hugging-face.png" height="32" alt="Hugging Face"></a>
 </p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-night.png"><img src="./assets/research.png" alt="SELECTED RESEARCH" height="26" align="middle"></picture></h2>
