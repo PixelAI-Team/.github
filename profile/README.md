@@ -13,41 +13,64 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-night.png"><img src="./assets/research.png" alt="SELECTED RESEARCH" height="26" align="middle"></picture></h2>
 
-<h3>
-  <a href="https://pixelai-team.github.io/TaoGesture/"><img align="right" src="./assets/taogesture.png" width="30%" alt="A 3D mesh and a virtual shop assistant with both palms up"></a>
-  TaoGesture &nbsp;<img src="./assets/iclr.png" alt="ICLR 2027" height="23" align="middle">
-</h3>
-
-StrokeForm aligns gestures with spoken words, controlling when each gesture peaks and how the hand is posed.
-
 <p>
-  <a href="https://pixelai-team.github.io/TaoGesture/"><img src="./assets/project.png" alt="Project" height="29" align="middle"></a>&#8194;<a href="https://pixelai-team.github.io/TaoGesture/assets/strokeform.pdf"><img src="./assets/paper.png" alt="Paper" height="29" align="middle"></a>&#8194;<a href="https://pixelai-team.github.io/TaoGesture/#applications"><img src="./assets/demo.png" alt="Demo" height="29" align="middle"></a>&#8194;<a href="https://pixelai-team.github.io/TaoGesture/#planning"><img src="./assets/compare.png" alt="Compare gestures" height="29" align="middle"></a>
+  <a href="https://pixelai-team.github.io/TaoGesture/"><picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/pub-taogesture-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/pub-taogesture-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/pub-taogesture-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/pub-taogesture-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pub-taogesture-desktop-dark.png">
+    <img src="./assets/pub-taogesture-desktop.png" width="100%" alt="StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens — Jingchuan Hu, Hongyun Yu, Gaige Wang, Jianchuan Chen, Zhiwen Chen, Chengfei Lv — International Conference on Learning Representations (ICLR 2027)">
+  </picture></a><br>
+  <picture><source media="(max-width: 575px)" srcset="./assets/pub-space-phone.png"><source media="(max-width: 930px)" srcset="./assets/pub-space-tablet.png"><img src="./assets/pub-space.png" alt=""></picture><a href="https://pixelai-team.github.io/TaoGesture/"><img src="./assets/pub-taogesture.png" height="32" alt="TaoGesture"></a>&#8194;<a href="https://arxiv.org/abs/2612.46211"><img src="./assets/pub-paper.png" height="32" alt="Paper"></a>&#8194;<a href="https://pixelai-team.github.io/TaoGesture/#applications"><img src="./assets/pub-demo.png" height="32" alt="Demo"></a>&#8194;<a href="https://pixelai-team.github.io/TaoGesture/#planning"><img src="./assets/pub-compare.png" height="32" alt="Compare"></a>&#8194;<a href="https://arxiv.org/bibtex/2612.46211"><img src="./assets/pub-bibtex.png" height="32" alt="BibTeX"></a>
 </p>
 
-<h3>
-  <a href="https://pixelai-team.github.io/TaoAvatar/"><img align="right" src="./assets/taoavatar.png" width="30%" alt="TaoAvatar’s full-body digital human interacting with an Apple Vision Pro user"></a>
-  TaoAvatar &nbsp;<img src="./assets/cvpr.png" alt="CVPR 2025 Highlight" height="23" align="middle">
-</h3>
-
-TaoAvatar turns multi-view video into full-body 3D avatars that run in real time on phones and AR headsets.
-
 <p>
-  <a href="https://pixelai-team.github.io/TaoAvatar/"><img src="./assets/project.png" alt="Project" height="29" align="middle"></a>&#8194;<a href="https://arxiv.org/abs/2503.17032"><img src="./assets/paper.png" alt="Paper" height="29" align="middle"></a>&#8194;<a href="https://youtu.be/BiZQKHTSUTI"><img src="./assets/video.png" alt="Video" height="29" align="middle"></a>
+  <a href="https://pixelai-team.github.io/TaoAvatar/"><picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/pub-taoavatar-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/pub-taoavatar-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/pub-taoavatar-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/pub-taoavatar-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pub-taoavatar-desktop-dark.png">
+    <img src="./assets/pub-taoavatar-desktop.png" width="100%" alt="TaoAvatar: Real-Time Lifelike Full-Body Talking Avatars for Augmented Reality via 3D Gaussian Splatting — Jianchuan Chen, Jingchuan Hu, Gaige Wang, Zhonghua Jiang, Tiansong Zhou, Zhiwen Chen, Chengfei Lv — IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2025) Highlight">
+  </picture></a><br>
+  <picture><source media="(max-width: 575px)" srcset="./assets/pub-space-phone.png"><source media="(max-width: 930px)" srcset="./assets/pub-space-tablet.png"><img src="./assets/pub-space.png" alt=""></picture><a href="https://pixelai-team.github.io/TaoAvatar/"><img src="./assets/pub-home.png" height="32" alt="Home"></a>&#8194;<a href="https://arxiv.org/abs/2503.17032"><img src="./assets/pub-paper.png" height="32" alt="Paper"></a>&#8194;<a href="https://youtu.be/BiZQKHTSUTI"><img src="./assets/pub-video.png" height="32" alt="Video"></a>&#8194;<a href="https://huggingface.co/datasets/PixelAI-Team/TalkBody4D"><img src="./assets/pub-dataset.png" height="32" alt="Dataset"></a>&#8194;<a href="https://arxiv.org/bibtex/2503.17032"><img src="./assets/pub-bibtex.png" height="32" alt="BibTeX"></a>
 </p>
 
-<h3>
-  <a href="https://pixelai-team.github.io/GaussianTalker/"><img align="right" src="./assets/gaussiantalker.png" width="30%" alt="GaussianTalker generated frames showing two speakers and four distinct lip shapes"></a>
-  GaussianTalker &nbsp;<img src="./assets/mm.png" alt="ACM MM 2024" height="23" align="middle">
-</h3>
-
-GaussianTalker uses 3D Gaussians to reproduce a speaker’s lip movements and facial expressions from audio.
-
 <p>
-  <a href="https://pixelai-team.github.io/GaussianTalker/"><img src="./assets/project.png" alt="Project" height="29" align="middle"></a>&#8194;<a href="https://arxiv.org/abs/2404.14037"><img src="./assets/paper.png" alt="Paper" height="29" align="middle"></a>&#8194;<a href="https://youtu.be/TYS-WlAchvM"><img src="./assets/video.png" alt="Video" height="29" align="middle"></a>
+  <a href="https://pixelai-team.github.io/GaussianTalker/"><picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/pub-gaussiantalker-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/pub-gaussiantalker-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/pub-gaussiantalker-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/pub-gaussiantalker-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pub-gaussiantalker-desktop-dark.png">
+    <img src="./assets/pub-gaussiantalker-desktop.png" width="100%" alt="GaussianTalker: Speaker-specific Talking Head Synthesis via 3D Gaussian Splatting — Hongyun Yu, Zhan Qu, Qihang Yu, Jianchuan Chen, Zhonghua Jiang, Zhiwen Chen, Shengyu Zhang, Jimin Xu, Fei Wu, Chengfei Lv, Gang Yu — ACM International Conference on Multimedia (ACM MM 2024)">
+  </picture></a><br>
+  <picture><source media="(max-width: 575px)" srcset="./assets/pub-space-phone.png"><source media="(max-width: 930px)" srcset="./assets/pub-space-tablet.png"><img src="./assets/pub-space.png" alt=""></picture><a href="https://pixelai-team.github.io/GaussianTalker/"><img src="./assets/pub-home.png" height="32" alt="Home"></a>&#8194;<a href="https://arxiv.org/abs/2404.14037"><img src="./assets/pub-paper.png" height="32" alt="Paper"></a>&#8194;<a href="https://youtu.be/TYS-WlAchvM"><img src="./assets/pub-video.png" height="32" alt="Video"></a>&#8194;<a href="https://arxiv.org/bibtex/2404.14037"><img src="./assets/pub-bibtex.png" height="32" alt="BibTeX"></a>
 </p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-night.png"><img src="./assets/tools.png" alt="DATA & TOOLS" height="26" align="middle"></picture></h2>
 
-<p><a href="https://huggingface.co/datasets/PixelAI-Team/TalkBody4D"><img src="./assets/dataset.png" alt="TalkBody4D" height="29" align="middle"></a> &nbsp; 59-camera recordings with SMPL-X fits. Access by request.</p>
+<p>
+  <a href="https://huggingface.co/datasets/PixelAI-Team/TalkBody4D"><picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/res-talkbody-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/res-talkbody-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/res-talkbody-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/res-talkbody-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/res-talkbody-desktop-dark.png">
+    <img src="./assets/res-talkbody-desktop.png" width="100%" alt="TalkBody4D — Dataset — Multi-view RGB recordings with camera calibration, masks and SMPL-X fits. — 59 cameras · 20 fps · 3000 × 4000 px — Access by request">
+  </picture></a><br>
+  <picture><source media="(max-width: 575px)" srcset="./assets/pub-space-phone.png"><source media="(max-width: 930px)" srcset="./assets/pub-space-tablet.png"><img src="./assets/pub-space.png" alt=""></picture><a href="https://huggingface.co/datasets/PixelAI-Team/TalkBody4D"><img src="./assets/pub-hugging-face.png" height="32" alt="Hugging Face"></a>&#8194;<a href="https://huggingface.co/datasets/PixelAI-Team/TalkBody4D#data-explanation"><img src="./assets/pub-data-format.png" height="32" alt="Data format"></a>&#8194;<a href="https://huggingface.co/datasets/PixelAI-Team/TalkBody4D#download-instructions"><img src="./assets/pub-access.png" height="32" alt="Access"></a>
+</p>
 
-<p><a href="https://github.com/alibaba/MNN/tree/master/apps/Android/MnnTaoAvatar"><img src="./assets/android.png" alt="MNN-TaoAvatar" height="29" align="middle"></a> &nbsp; Real-time 3D avatar demo for Android, powered by MNN.</p>
+<p>
+  <a href="https://github.com/alibaba/MNN/tree/master/apps/Android/MnnTaoAvatar"><picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/res-mnn-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/res-mnn-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/res-mnn-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/res-mnn-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/res-mnn-desktop-dark.png">
+    <img src="./assets/res-mnn-desktop.png" width="100%" alt="MNN-TaoAvatar — Android app — A conversational 3D avatar with on-device speech synthesis and animation. — Local LLM · Real-time rendering — Runs offline">
+  </picture></a><br>
+  <picture><source media="(max-width: 575px)" srcset="./assets/pub-space-phone.png"><source media="(max-width: 930px)" srcset="./assets/pub-space-tablet.png"><img src="./assets/pub-space.png" alt=""></picture><a href="https://github.com/alibaba/MNN/tree/master/apps/Android/MnnTaoAvatar"><img src="./assets/pub-code.png" height="32" alt="Code"></a>&#8194;<a href="https://github.com/alibaba/MNN/tree/master/apps/Android/MnnTaoAvatar#setup-and-run"><img src="./assets/pub-setup.png" height="32" alt="Setup"></a>&#8194;<a href="https://github.com/alibaba/MNN/tree/master/apps/Android/MnnTaoAvatar#releases"><img src="./assets/pub-releases.png" height="32" alt="Releases"></a>
+</p>
