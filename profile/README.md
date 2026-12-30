@@ -21,6 +21,17 @@
   <a href="https://alibaba.github.io/Taobao3D/en/"><img src="./assets/pub-taobao3d.png" height="32" alt="Taobao3D"></a> <a href="https://github.com/orgs/PixelAI-Team/repositories"><img src="./assets/pub-github.png" height="32" alt="GitHub"></a> <a href="https://huggingface.co/PixelAI-Team"><img src="./assets/pub-hugging-face.png" height="32" alt="Hugging Face"></a>
 </p>
 
+<p align="center">
+  <a href="mailto:zhiwen.czw@taobao.com" title="Email zhiwen.czw@taobao.com"><picture>
+    <source media="(max-width: 575px) and (prefers-color-scheme: dark)" srcset="./assets/hiring-phone-dark.png">
+    <source media="(max-width: 575px)" srcset="./assets/hiring-phone.png">
+    <source media="(max-width: 930px) and (prefers-color-scheme: dark)" srcset="./assets/hiring-tablet-dark.png">
+    <source media="(max-width: 930px)" srcset="./assets/hiring-tablet.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hiring-desktop-dark.png">
+    <img src="./assets/hiring-desktop.png" width="100%" alt="We’re hiring for full-time positions and internships. Contact zhiwen.czw@taobao.com">
+  </picture></a>
+</p>
+
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-night.png"><img src="./assets/research.png" alt="SELECTED RESEARCH" height="26" align="middle"></picture></h2>
 
 <p>
